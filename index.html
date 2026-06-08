@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHILOSOPHIA — Falsafa Olami</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-symbol">Φ</span>
+        <span class="logo-text">PHILOSOPHIA</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Falsafa haqida</a></li>
+        <li><a href="#timeline" class="nav-link">Tarix</a></li>
+        <li><a href="#thinkers" class="nav-link">Faylasuflar</a></li>
+        <li><a href="#branches" class="nav-link">Yo'nalishlar</a></li>
+        <li><a href="#quiz" class="nav-link">Test</a></li>
+        <li><a href="#contact" class="nav-link">Bog'lanish</a></li>
+      </ul>
+      <a href="#quiz" class="nav-cta">Testni boshlash</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+      <div class="shape shape-6"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        O'zbekiston universiteti · Falsafa kursi
+      </div>
+      <h1 class="hero-title">
+        Falsafa <span class="gradient-text">Dunyoni</span><br />Anglash Yo'lidir
+      </h1>
+      <p class="hero-subtitle">
+        Insoniyat tafakkurini o'zgartirgan g'oyalar, mutafakkirlar va savollarni<br />
+        o'rganing. Bilim va hikmat olamiga xush kelibsiz.
+      </p>
+      <div class="hero-buttons">
+        <a href="#thinkers" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          Faylasuflarni ko'rish
+        </a>
+        <a href="#quiz" class="btn btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+            <line x1="12" y1="17" x2="12.01" y2="17" />
+          </svg>
+          Testni boshlash
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">2500+</span>
+          <span class="hero-stat-label">Yillik tarix</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">100+</span>
+          <span class="hero-stat-label">Mashhur faylasuf</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">20+</span>
+          <span class="hero-stat-label">Asosiy yo'nalish</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-container">
+        <div class="hero-img-glow"></div>
+        <img
+          src="https://images.pexels.com/photos/31500649/pexels-photo-31500649.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=800"
+          alt="Sokrat byusti" class="hero-img" />
+        <div class="hero-img-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+          <div>
+            <div class="badge-title">Falsafa fani</div>
+            <div class="badge-sub">O'qishni boshlang</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Pastga suring</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-wrapper">
+            <img
+              src="https://images.pexels.com/photos/34923522/pexels-photo-34923522.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+              alt="Falsafa kitoblari" class="about-img" />
+            <div class="about-img-overlay">
+              <div class="about-quote-card">
+                <p>"Bilaman, faqat bilmaganligimni bilaman."</p>
+                <cite>— Sokrat</cite>
+              </div>
+            </div>
+          </div>
+          <div class="about-floating-card">
+            <div class="floating-card-icon">🏛️</div>
+            <div class="floating-card-text">
+              <strong>Qadimgi Yunoniston</strong>
+              <span>Falsafaning vatani</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <div class="section-tag">Falsafa haqida</div>
+          <h2 class="section-title">Fikrlash san'ati —<br /><span class="gradient-text">Falsafa</span></h2>
+          <p class="about-text">
+            Falsafa — hayotning mazmuni, axloqning asoslari, borliq va bilimning tabiati haqidagi eng chuqur savollarni
+            o'rganuvchi fan. U insoniyatning aqli va qalbini bir necha ming yil davomida shakllantirgan.
+          </p>
+          <p class="about-text">
+            O'zbekistonda falsafa ta'limi milliy va jahon tafakkuri an'analarini birlashtiradi. Qadimgi yunon
+            falsafasidan tortib, sharq mutafakkirlari — Forobiy, Ibn Sino va Beruniy merosigacha bo'lgan ulkan ma'naviy
+            boyliqni o'rganadi.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card reveal">
+              <div class="stat-icon">⏳</div>
+              <div class="stat-number" data-target="2500">0</div>
+              <div class="stat-plus">+ Yil</div>
+              <div class="stat-label">Falsafa tarixi</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-icon">🧠</div>
+              <div class="stat-number" data-target="100">0</div>
+              <div class="stat-plus">+</div>
+              <div class="stat-label">Mashhur faylasuf</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-icon">📚</div>
+              <div class="stat-number" data-target="20">0</div>
+              <div class="stat-plus">+</div>
+              <div class="stat-label">Asosiy yo'nalish</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== TIMELINE ======================== -->
+  <section class="timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Tarixiy yo'l</div>
+        <h2 class="section-title">Falsafaning <span class="gradient-text">Davrlari</span></h2>
+        <p class="section-subtitle">Qadimgi zamonlardan hozirgi kungacha falsafiy tafakkurning rivojlanishi</p>
+      </div>
+      <div class="timeline-container reveal">
+        <div class="timeline-track"></div>
+        <div class="timeline-items">
+
+          <div class="timeline-item" data-period="qadimgi">
+            <div class="timeline-dot">
+              <span>Φ</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-label">Mil. avv. VI–II asr</div>
+              <h3 class="timeline-title">Qadimgi Falsafa</h3>
+              <p class="timeline-desc">Sokrat, Platon va Aristotel asarlarida ko'ringan borliq, bilim va axloq haqidagi
+                dastlabki chuqur savollar. Milet maktabi, sofistlar va stoiklar.</p>
+              <div class="timeline-tags">
+                <span>Sokrat</span><span>Platon</span><span>Aristotel</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-period="urtaasr">
+            <div class="timeline-dot">
+              <span>✝</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-label">V–XV asr</div>
+              <h3 class="timeline-title">O'rta Asr Falsafasi</h3>
+              <p class="timeline-desc">Sharq va G'arb falsafasining uyg'unlashuvi. Forobiy, Ibn Sino, Ibn Rushd kabi
+                buyuk islom mutafakkirlari. Sxolastika va ilohiyot falsafasi.</p>
+              <div class="timeline-tags">
+                <span>Forobiy</span><span>Ibn Sino</span><span>Avgustin</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-period="uyghonish">
+            <div class="timeline-dot">
+              <span>✦</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-label">XIV–XVII asr</div>
+              <h3 class="timeline-title">Uyg'onish Davri</h3>
+              <p class="timeline-desc">Insonparvarlik falsafasining yuksalishi. Klassik bilimlarning qayta kashf
+                etilishi. Tabiat va inson markazga qo'yildi. Makyavelli, Erazm va Moro asarlari.</p>
+              <div class="timeline-tags">
+                <span>Makyavelli</span><span>Erazm</span><span>Moro</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-period="yangi">
+            <div class="timeline-dot">
+              <span>⚙</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-label">XVII–XIX asr</div>
+              <h3 class="timeline-title">Yangi Davr Falsafasi</h3>
+              <p class="timeline-desc">Dekart, Kant va Hegel tizimlarining vujudga kelishi. Empirizm va ratsionalizm
+                tortishuvi. Ma'rifatparvarlik va inqilobiy g'oyalar davri.</p>
+              <div class="timeline-tags">
+                <span>Dekart</span><span>Kant</span><span>Hegel</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-period="zamonaviy">
+            <div class="timeline-dot">
+              <span>∞</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-period-label">XX–XXI asr</div>
+              <h3 class="timeline-title">Zamonaviy Falsafa</h3>
+              <p class="timeline-desc">Ekzistentsializm, analitik falsafa, postmodernizm va fenomenologiya. Sartr,
+                Vitgenshtayn, Haysidegger va Fuko g'oyalari. Sun'iy intellekt etikasi.</p>
+              <div class="timeline-tags">
+                <span>Sartr</span><span>Vitgenshtayn</span><span>Fuko</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== THINKERS ======================== -->
+  <section class="thinkers" id="thinkers">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Ulug' mutafakkirlar</div>
+        <h2 class="section-title">Mashhur <span class="gradient-text">Faylasuflar</span></h2>
+        <p class="section-subtitle">Insoniyat tafakkurini abadiy o'zgartirgan daholar bilan tanishing</p>
+      </div>
+      <div class="thinkers-grid">
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/31500649/pexels-photo-31500649.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Sokrat" />
+            <div class="thinker-overlay">
+              <p>"Bilaman, faqat bilmaganligimni bilaman."</p>
+            </div>
+            <div class="thinker-era">Qadimgi</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Sokrat</h3>
+            <span class="thinker-years">Mil. avv. 470 — 399</span>
+            <p>Axloqiy falsafaning asoschilaridan biri. O'z usuli — suhbat orqali haqiqatni izlash (mayevtika) bilan
+              mashhur. Hech kitob yozmagan, ammo shogirdlari orqali abadiylashtirgan.</p>
+            <div class="thinker-tags">
+              <span>Axloq</span><span>Dialektika</span><span>Siyosat</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/15253822/pexels-photo-15253822.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Platon" />
+            <div class="thinker-overlay">
+              <p>"Fikr — ruhning o'z-o'zi bilan suhbati."</p>
+            </div>
+            <div class="thinker-era">Qadimgi</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Platon</h3>
+            <span class="thinker-years">Mil. avv. 428 — 348</span>
+            <p>G'oyalar nazariyasining muallifi. Akademiyaning asoschisi. "Davlat", "Suhbatlar" asarlari bilan falsafa
+              tarixida o'chmas iz qoldirgan. Sokratning eng ulug' shogirdi.</p>
+            <div class="thinker-tags">
+              <span>Metafizika</span><span>Siyosat</span><span>Estetika</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/15070712/pexels-photo-15070712.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Aristotel" />
+            <div class="thinker-overlay">
+              <p>"Baxt — faoliyatning yuksak maqsadi."</p>
+            </div>
+            <div class="thinker-era">Qadimgi</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Aristotel</h3>
+            <span class="thinker-years">Mil. avv. 384 — 322</span>
+            <p>Mantiqning asoschilaridan biri. Biologiya, fizika, axloq, siyosat va estetikaga oid asarlar muallifi.
+              Iskandar Zulqarnaynning ustozи. Likey maktabini tashkil etgan.</p>
+            <div class="thinker-tags">
+              <span>Mantiq</span><span>Tabiiyot</span><span>Axloq</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/11003040/pexels-photo-11003040.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Dekart" />
+            <div class="thinker-overlay">
+              <p>"Men fikrlayman, demak men mavjudman."</p>
+            </div>
+            <div class="thinker-era">Yangi davr</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Rene Dekart</h3>
+            <span class="thinker-years">1596 — 1650</span>
+            <p>Zamonaviy falsafaning otasi. Analitik geometriya va ratsionalizm asoschilaridan biri. "Cogito, ergo sum"
+              — men fikrlayman, demak men mavjudman — deya mashhur bo'lgan.</p>
+            <div class="thinker-tags">
+              <span>Ratsionalizm</span><span>Matematika</span><span>Gnoseologiya</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/11440782/pexels-photo-11440782.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Kant" />
+            <div class="thinker-overlay">
+              <p>"Faqat ikki narsa cheksiz: koinot va inson ahmoqligi."</p>
+            </div>
+            <div class="thinker-era">Yangi davr</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Immanuil Kant</h3>
+            <span class="thinker-years">1724 — 1804</span>
+            <p>Kritik falsafaning buyuk namoyandasi. "Sof aqlning tanqidi" asari bilan falsafada inqilob yasadi. Axloq
+              va estetika sohasida ham ulkan hissa qo'shgan german faylasufi.</p>
+            <div class="thinker-tags">
+              <span>Kritisizm</span><span>Axloq</span><span>Epistemologiya</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="thinker-card reveal">
+          <div class="thinker-img-wrap">
+            <img
+              src="https://images.pexels.com/photos/32551800/pexels-photo-32551800.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=400&w=400"
+              alt="Nitsshe" />
+            <div class="thinker-overlay">
+              <p>"Hayotga bo'lgan sabab borki, uni qanday o'tkazilishiga ko'nikadi."</p>
+            </div>
+            <div class="thinker-era">XIX asr</div>
+          </div>
+          <div class="thinker-info">
+            <h3>Fridrix Nitsshe</h3>
+            <span class="thinker-years">1844 — 1900</span>
+            <p>"Xudo vafot etdi" degan shior bilan mashhur bo'lgan german faylasufi. "Zardushtning nutqi", "Kuch
+              irodasi" asarlarida yangi qadriyatlar tizimini yaratdi. Ekzistentsializmga asos soldi.</p>
+            <div class="thinker-tags">
+              <span>Ekzistentsializm</span><span>Axloq</span><span>Madaniyat</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== BRANCHES ======================== -->
+  <section class="branches" id="branches">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Yo'nalishlar</div>
+        <h2 class="section-title">Falsafaning <span class="gradient-text">Sohalari</span></h2>
+        <p class="section-subtitle">Falsafaning asosiy yo'nalishlari va ularning o'rganish doirasi</p>
+      </div>
+      <div class="branches-grid">
+
+        <div class="branch-card reveal" style="--delay:0s">
+          <div class="branch-icon-wrap" style="--color:#2563EB">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </div>
+          <h3>Axloq (Etika)</h3>
+          <p>Yaxshilik va yomonlik, burch va mas'uliyat, adolat va erkinlik tushunchalarini o'rganuvchi falsafa sohasi.
+            Insonning to'g'ri yashash yo'llarini izlaydi.</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="branch-card reveal" style="--delay:0.1s">
+          <div class="branch-icon-wrap" style="--color:#7C3AED">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+            </svg>
+          </div>
+          <h3>Mantiq (Logika)</h3>
+          <p>To'g'ri fikrlash qoidalari va usullarini o'rganuvchi fan. Dalil va xulosa chiqarish tamoyillari. Deduktiv,
+            induktiv va abduktiv mantiq turlarini o'z ichiga oladi.</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="branch-card reveal" style="--delay:0.2s">
+          <div class="branch-icon-wrap" style="--color:#0EA5E9">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+          </div>
+          <h3>Metafizika</h3>
+          <p>Borliqning eng chuqur asoslari, mavjudlik tabiati, vaqt, makon va sabab-natija munosabatlarini o'rganadigan
+            falsafaning asosiy bo'limi.</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="branch-card reveal" style="--delay:0.3s">
+          <div class="branch-icon-wrap" style="--color:#F59E0B">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+          </div>
+          <h3>Epistemologiya</h3>
+          <p>Bilimning tabiati, manbai, chegaralari va asoslanishi haqidagi fan. "Biz nima bila olamiz?", "Haqiqat
+            nima?" kabi fundamental savollarga javob izlaydi.</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="branch-card reveal" style="--delay:0.4s">
+          <div class="branch-icon-wrap" style="--color:#EC4899">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+          </div>
+          <h3>Estetika</h3>
+          <p>Go'zallik, san'at va badiiy idrok haqidagi falsafa sohasi. Nima uchun biror narsa chiroyli deb hisoblanadi?
+            San'atning mohiyati va maqsadi nima?</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="branch-card reveal" style="--delay:0.5s">
+          <div class="branch-icon-wrap" style="--color:#10B981">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M9 9h6M9 12h6M9 15h4" />
+            </svg>
+          </div>
+          <h3>Siyosiy Falsafa</h3>
+          <p>Davlat, hokimiyat, adolat va jamiyat tuzilishi haqidagi falsafa yo'nalishi. Demokratiya, erkinlik, tenglik
+            va insonning huquqlari masalalarini o'rganadi.</p>
+          <div class="branch-link">
+            <span>Ko'proq o'qish</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== WISDOM ======================== -->
+  <section class="wisdom" id="wisdom">
+    <div class="container">
+      <div class="wisdom-card reveal">
+        <div class="wisdom-bg-shape"></div>
+        <div class="wisdom-header">
+          <div class="section-tag light">Kunlik Hikmat</div>
+          <h2 class="section-title light">Donishmandlar <span class="gradient-text-light">So'zi</span></h2>
+          <p class="section-subtitle light">Buyuk mutafakkirlarning abadiy hikmatlari</p>
+        </div>
+        <div class="quote-display">
+          <div class="quote-mark">"</div>
+          <blockquote class="quote-text" id="quoteText">
+            O'zingni bil — bu barcha donishmandlikning boshlanishidir.
+          </blockquote>
+          <div class="quote-author" id="quoteAuthor">— Sokrat</div>
+        </div>
+        <div class="quote-category" id="quoteCategory">Axloq · Qadimgi Yunoniston</div>
+        <button class="btn-quote" id="newQuoteBtn" onclick="generateQuote()">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 4v6h-6" />
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+          </svg>
+          Yangi hikmat
+        </button>
+        <div class="wisdom-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== QUIZ ======================== -->
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Bilimingizni sinang</div>
+        <h2 class="section-title">Falsafiy <span class="gradient-text">Test</span></h2>
+        <p class="section-subtitle">5 ta savol bilan falsafa bo'yicha bilimingizni tekshiring</p>
+      </div>
+      <div class="quiz-wrapper reveal">
+        <div class="quiz-card" id="quizCard">
+          <!-- Start Screen -->
+          <div class="quiz-start" id="quizStart">
+            <div class="quiz-start-icon">🧠</div>
+            <h3>Falsafiy Test</h3>
+            <p>5 ta savol, har birida 4 ta javob. Bilimingizni sinab ko'ring!</p>
+            <div class="quiz-features">
+              <div class="quiz-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <span>5 daqiqa</span>
+              </div>
+              <div class="quiz-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg>
+                <span>5 savol</span>
+              </div>
+              <div class="quiz-feature">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2">
+                  <path
+                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <span>Ball va natija</span>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="startQuiz()">Testni boshlash →</button>
+          </div>
+
+          <!-- Quiz Questions -->
+          <div class="quiz-questions" id="quizQuestions" style="display:none">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="progressFill"></div>
+            </div>
+            <div class="quiz-progress-text">
+              <span id="currentQ">1</span> / <span id="totalQ">5</span> savol
+            </div>
+            <div class="quiz-question" id="questionText"></div>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-nav">
+              <div class="quiz-score-live">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2">
+                  <path
+                    d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                Ball: <span id="liveScore">0</span>
+              </div>
+              <button class="btn-next" id="nextBtn" onclick="nextQuestion()" style="display:none">
+                Keyingisi <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quiz Result -->
+          <div class="quiz-result" id="quizResult" style="display:none">
+            <div class="result-emoji" id="resultEmoji"></div>
+            <h3 id="resultTitle"></h3>
+            <p id="resultMessage"></p>
+            <div class="result-score-display">
+              <div class="result-circle">
+                <svg class="circle-svg" viewBox="0 0 120 120">
+                  <circle class="circle-bg" cx="60" cy="60" r="50" />
+                  <circle class="circle-fill" id="scoreCircle" cx="60" cy="60" r="50" stroke-dasharray="314"
+                    stroke-dashoffset="314" />
+                </svg>
+                <div class="circle-score">
+                  <span id="finalScore">0</span>
+                  <small>/5</small>
+                </div>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-full" onclick="resetQuiz()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 4v6h-6" />
+                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+              </svg>
+              Qayta urinib ko'ring
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FACTS ======================== -->
+  <section class="facts" id="facts">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Qiziqarli faktlar</div>
+        <h2 class="section-title">Siz Bilarmidingiz? <span class="gradient-text">🤔</span></h2>
+        <p class="section-subtitle">Falsafa haqida hayratlanarli ma'lumotlar</p>
+      </div>
+      <div class="facts-grid">
+
+        <div class="fact-card reveal" style="--i:1">
+          <div class="fact-number">01</div>
+          <div class="fact-icon">🏛️</div>
+          <h3>Falsafaning vatani</h3>
+          <p>Falsafa miloddan avvalgi VI asrda Qadimgi Yunonistonda — Milet shahri atrofida paydo bo'lgan. Birinchi
+            faylasuf Fales suv barcha narsalarning asosi deb hisoblagan.</p>
+        </div>
+
+        <div class="fact-card reveal" style="--i:2">
+          <div class="fact-number">02</div>
+          <div class="fact-icon">✍️</div>
+          <h3>Sokrat kitob yozmagan</h3>
+          <p>Sokrat umri davomida birorta ham kitob yozmagan. Uning barcha g'oyalari shogirdi Platon tomonidan dialoglar
+            shaklida yozib qoldirilgan. Lekin u falsafa tarixida eng mashhur shaxs.</p>
+        </div>
+
+        <div class="fact-card reveal" style="--i:3">
+          <div class="fact-number">03</div>
+          <div class="fact-icon">⚔️</div>
+          <h3>Aristotel va Iskandar</h3>
+          <p>Aristotel buyuk sarkarda Iskandar Zulqarnaynning shaxsiy ustozi bo'lgan. 13 yoshlik shahzodaga falsafa,
+            siyosat, adabiyot va tabiatni o'rgatgan. Bu hamkorlik tarixni o'zgartirdi.</p>
+        </div>
+
+        <div class="fact-card reveal" style="--i:4">
+          <div class="fact-number">04</div>
+          <div class="fact-icon">🌙</div>
+          <h3>Sharq falsafasining dahosi</h3>
+          <p>Abu Ali Ibn Sino — nafaqat buyuk faylasuf, balki tabib ham edi. "Al-Qonun fit-Tib" asari 600 yil davomida
+            Yevropa va Sharq universitetlarida tibbiyot darsligi sifatida o'qitilgan.</p>
+        </div>
+
+        <div class="fact-card reveal" style="--i:5">
+          <div class="fact-number">05</div>
+          <div class="fact-icon">💡</div>
+          <h3>"Falsafa" so'zining ma'nosi</h3>
+          <p>"Falsafa" yunoncha "philosophia" so'zidan kelib chiqqan: "philos" — sevuvchi, "sophia" — donolik. Demak,
+            falsafa — donishmandlikni sevish san'ati. Bu terminni birinchi Pifagor ishlatgan.</p>
+        </div>
+
+        <div class="fact-card reveal" style="--i:6">
+          <div class="fact-number">06</div>
+          <div class="fact-icon">🕰️</div>
+          <h3>Kant va tartib</h3>
+          <p>Immanuil Kant shunchalik tartibli bo'lgan, qo'shnilari uning sayrga chiqishini ko'rib soatlarini
+            to'g'rilaganlar. U umri davomida tug'ilgan shahridan 100 km dan uzoqga chiqmagan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info reveal">
+          <div class="section-tag">Bog'lanish</div>
+          <h2 class="section-title">Savolingiz <span class="gradient-text">Bormi?</span></h2>
+          <p class="contact-desc">Falsafa kursi bo'yicha savollaringiz yoki fikr-mulohazalaringizni biz bilan ulashing.
+            Jamoamiz siz bilan bog'lanadi.</p>
+          <div class="contact-links">
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Elektron pochta</span>
+                <span class="contact-value">falsafa@university.uz</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7C3AED" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Manzil</span>
+                <span class="contact-value">Farg'ona, O'zbekiston</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon-wrap">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.42 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Telefon</span>
+                <span class="contact-value">+998 71 234 56 78</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+            <div class="form-group">
+              <label for="name">To'liq ismingiz</label>
+              <input type="text" id="name" placeholder="Ismingizni kiriting..." required />
+            </div>
+            <div class="form-group">
+              <label for="email">Elektron pochtangiz</label>
+              <input type="email" id="email" placeholder="email@example.uz" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Mavzu</label>
+              <select id="subject">
+                <option value="">Mavzuni tanlang</option>
+                <option value="falsafa">Falsafa kursi haqida</option>
+                <option value="test">Test natijalari</option>
+                <option value="hamkorlik">Hamkorlik</option>
+                <option value="boshqa">Boshqa savol</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Xabaringiz</label>
+              <textarea id="message" placeholder="Savolingiz yoki fikringizni yozing..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              Xabar yuborish
+            </button>
+            <div class="form-success" id="formSuccess">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog'lanamiz.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo">
+            <span class="logo-symbol">Φ</span>
+            <span class="logo-text">PHILOSOPHIA</span>
+          </a>
+          <p class="footer-desc">Farg'ona davlat texnika universitetlari uchun mo'ljallangan zamonaviy falsafa ta'lim
+            platformasi.
+            Bilim va hikmat olamiga xush kelibsiz.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Telegram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.94 8.19l-2.02 9.53c-.15.67-.54.84-1.09.52l-3-2.21-1.45 1.4c-.16.16-.3.3-.61.3l.21-3.03 5.53-4.99c.24-.21-.05-.33-.37-.12L6.6 14.47l-2.94-.92c-.64-.2-.65-.64.13-.95l11.5-4.43c.53-.19 1 .13.65.02z" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Sahifalar</h4>
+          <ul>
+            <li><a href="#about">Falsafa haqida</a></li>
+            <li><a href="#timeline">Tarixiy yo'l</a></li>
+            <li><a href="#thinkers">Faylasuflar</a></li>
+            <li><a href="#branches">Yo'nalishlar</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Resurslar</h4>
+          <ul>
+            <li><a href="#wisdom">Donishmandlar so'zi</a></li>
+            <li><a href="#quiz">Falsafiy test</a></li>
+            <li><a href="#facts">Qiziqarli faktlar</a></li>
+            <li><a href="#contact">Bog'lanish</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Universitetlar</h4>
+          <ul>
+            <li><a href="#">NamDU Falsafa</a></li>
+            <li><a href="#">ToshDU</a></li>
+            <li><a href="#">SamDU</a></li>
+            <li><a href="#">TDYU</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 PHILOSOPHIA. Barcha huquqlar himoyalangan.</p>
+        <p class="footer-credit">Universitet loyihasi · Falsafa kursi · O'zbekiston</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
